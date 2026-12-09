@@ -1,6 +1,6 @@
 # 5th Root Sums
 
-This repository contains the Python script `minsums_check.py`, which verifies Theorems 1 and 2 of the paper *The Minimal Absolute Value of Sums of Fifth Roots of Unity*, by Akihiro Munemasa, Guillermo Núñez Ponasso, and Yohei Tachiya.
+This repository contains the Python script `minsums_check.py`, which verifies Theorems 1 and 2 of the paper *The Minimal Absolute Value of Sums of Fifth Roots of Unity*, by Akihiro Munemasa, Guillermo Núñez Ponasso, and Yohei Tachiya. It also contains the document `minsums_check.pdf`, which gives additional details on the computational approach employed here.
 
 ## Script
 
