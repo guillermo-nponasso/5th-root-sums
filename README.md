@@ -4,9 +4,7 @@ This repository contains the Python script `minsums_check.py`, which verifies Th
 
 ## Script
 
-`minsums_check.py` performs an exhaustive check of the minimal absolute values of sums of fifth roots of unity (Theorems 1 and 2 of the paper), using exact integer arithmetic only. Checking the validity of Theorems 1 and 2 computationally for $$n=1,\dots,35 $$ is sufficient to show their validity for all positive integers.
-
-
+`minsums_check.py` performs an exhaustive check of the minimal absolute values of sums of fifth roots of unity (Theorems 1 and 2 of the paper), using exact integer arithmetic only. Theorems 1 and 2 handle the general case and rely on exhaustive computation only for small $n$ ($n\le 10$ for Theorem 1, and $n\le 35$ for Theorem 2). The code provided here checks both theorems. If desired, the user can compute minimal sums exhaustively for a range larger than $1\le n \le 35$.
 
 **Requirements:** Python 3 (standard library only).
 
@@ -18,8 +16,6 @@ python minsums_check.py 50    # n = 1,...,50
 python minsums_check.py 35 -q # only print the final summary
 python minsums_check.py 20 -m # also list all minimal sums for each n
 ```
-
-
 
 For each integer $n$, the program enumerates all tuples of non-negative integers $(a_0,\ldots,a_4)$ satisfying
 
@@ -80,6 +76,6 @@ Elements of $\mathbb{Z}[\sqrt{5}]$ are compared exactly using integer arithmetic
 
 Copyright © 2026 Akihiro Munemasa, Guillermo Núñez Ponasso, and Yohei Tachiya.
 
-This repository is licensed under the **Creative Commons Attribution 4.0 International License (CC BY 4.0)**.
-
-[Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/)
+- The code (`minsums_check.py`) is licensed under the [MIT License](LICENSE).
+- The document `minsums_check.pdf` is licensed under the
+  [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
